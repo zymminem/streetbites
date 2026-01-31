@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">StreetBites</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="hello_streetbiter">Hello, StreetBiter!</string>
+    <string name="gps_finding_food">GPS: Finding nearby delicious food !</string>
+    <string name="discover_categories">Discover Categories</string>
+    <string name="junk_food">Junk Food</string>
+    <string name="dessert">Dessert</string>
+    <string name="sabah_sarawak">Sabah &amp; Sarawak</string>
+    <string name="junk_food_icon_desc">Junk Food Icon</string>
+    <string name="dessert_icon_desc">Dessert Icon</string>
+    <string name="sabah_sarawak_icon_desc">Sabah and Sarawak Icon</string>
+
+    <!-- ProfileActivity strings -->
+    <string name="street_food">Street Food</string>
+    <string name="sabah_sarawak_special">Sabah &amp; Sarawak Special</string>
+    <string name="user_id_format">ID: %1$s</string>
+    <string name="location_detected">Location detected!</string>
+    <string name="location_error_gps">Unable to get location. Is GPS on?</string>
+    <string name="fill_all_fields">Please fill in all fields</string>
+    <string name="vendor_reported_success">Vendor Reported Successfully!</string>
+    <string name="server_error_format">Server Error: %1$d</string>
+    <string name="network_error_xampp">Network Error: Check XAMPP is running</string>
+    <string name="invalid_coordinates">Invalid coordinates</string>
+    <string name="error_fetching_data">Error fetching data</string>
+    <string name="base_url">http://10.0.2.2/serverside/</string>
+
+    <string-array name="vendor_types">
+        <item>@string/street_food</item>
+        <item>@string/junk_food</item>
+        <item>@string/dessert</item>
+        <item>@string/sabah_sarawak_special</item>
+    </string-array>
+</resources>

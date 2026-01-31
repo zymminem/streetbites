@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">@color/primary_warm</color>
+
+    <!-- Warm Color Palette -->
+    <color name="primary_warm">@color/secondary_container_warm</color> <!-- Deep Orange 400 -->
+    <color name="on_primary_warm">#FFFFFF</color>
+    <color name="primary_container_warm">#FFCCBC</color>
+    <color name="on_primary_container_warm">#3E2723</color>
+
+    <color name="secondary_warm">#FFA726</color> <!-- Orange 400 -->
+    <color name="on_secondary_warm">#FFFFFF</color>
+    <color name="secondary_container_warm">#FFE0B2</color>
+    <color name="on_secondary_container_warm">#5D4037</color>
+
+    <color name="tertiary_warm">#FFAB91</color> <!-- Deep Orange 200 -->
+    <color name="on_tertiary_warm">#3E2723</color>
+
+    <color name="background_warm">#FFF8E1</color> <!-- Amber 50 -->
+    <color name="on_background_warm">#3E2723</color>
+    <color name="surface_warm">#FFF8E1</color>
+    <color name="on_surface_warm">#3E2723</color>
+</resources>

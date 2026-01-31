@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001264929805",
+    "project_id": "streetbites-b9582",
+    "storage_bucket": "streetbites-b9582.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001264929805:android:8d3bca537f044151738944",
+        "android_client_info": {
+          "package_name": "com.eketike.streetbites"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCciM61lqTQtMAFQBLIAnN_po_V35Ozg0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
