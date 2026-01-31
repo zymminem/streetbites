@@ -43,7 +43,7 @@ public class AboutActivity extends AppCompatActivity {
 
         Button btnGithub = findViewById(R.id.btnGithub);
         btnGithub.setOnClickListener(v -> {
-            String url = "https://github.com/your-group-repo";
+            String url = "https://github.com/zymminem/streetbites";
             Intent i = new Intent(Intent.ACTION_VIEW);
             i.setData(Uri.parse(url));
             startActivity(i);
